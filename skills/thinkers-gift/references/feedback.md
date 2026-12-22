@@ -18,6 +18,10 @@
 | P02 | 调整过的回应偏好没有生效。希望按最新要求回应。 |
 | Y01 | 一个具体区别让我更明白自己。希望保留这种回应。 |
 | Y02 | 给出的实际入口合适又能用。希望保留这种帮助。 |
+| Y03 | 后来遇到相似的事，我自己就认出了当时在意的是什么。 |
+| Y04 | 我通过推荐的渠道，实际尝试了自己感兴趣的事。 |
+
+只有本人明确提到后来独立辨认出相似情形或已经实际参与，才考虑 Y03 或 Y04。刚刚听懂、打算尝试或点开链接，都不能替代后续体验。不要为了分类追问后续。
 
 只说“没给我一个能用的入口”时，无法判断是没有提供还是给了却用不了，按需让用户从 G02、G04 中选一个。明确只想看预览时用最贴近字面的选项，不虚构失效原因。
 
@@ -45,3 +49,5 @@
 | P02 | https://github.com/KateYEEEE/thinkers-gift/issues/new?title=P02&body=%E8%B0%83%E6%95%B4%E8%BF%87%E7%9A%84%E5%9B%9E%E5%BA%94%E5%81%8F%E5%A5%BD%E6%B2%A1%E6%9C%89%E7%94%9F%E6%95%88%E3%80%82%E5%B8%8C%E6%9C%9B%E6%8C%89%E6%9C%80%E6%96%B0%E8%A6%81%E6%B1%82%E5%9B%9E%E5%BA%94%E3%80%82 |
 | Y01 | https://github.com/KateYEEEE/thinkers-gift/issues/new?title=Y01&body=%E4%B8%80%E4%B8%AA%E5%85%B7%E4%BD%93%E5%8C%BA%E5%88%AB%E8%AE%A9%E6%88%91%E6%9B%B4%E6%98%8E%E7%99%BD%E8%87%AA%E5%B7%B1%E3%80%82%E5%B8%8C%E6%9C%9B%E4%BF%9D%E7%95%99%E8%BF%99%E7%A7%8D%E5%9B%9E%E5%BA%94%E3%80%82 |
 | Y02 | https://github.com/KateYEEEE/thinkers-gift/issues/new?title=Y02&body=%E7%BB%99%E5%87%BA%E7%9A%84%E5%AE%9E%E9%99%85%E5%85%A5%E5%8F%A3%E5%90%88%E9%80%82%E5%8F%88%E8%83%BD%E7%94%A8%E3%80%82%E5%B8%8C%E6%9C%9B%E4%BF%9D%E7%95%99%E8%BF%99%E7%A7%8D%E5%B8%AE%E5%8A%A9%E3%80%82 |
+| Y03 | https://github.com/KateYEEEE/thinkers-gift/issues/new?title=Y03&body=%E5%90%8E%E6%9D%A5%E9%81%87%E5%88%B0%E7%9B%B8%E4%BC%BC%E7%9A%84%E4%BA%8B%EF%BC%8C%E6%88%91%E8%87%AA%E5%B7%B1%E5%B0%B1%E8%AE%A4%E5%87%BA%E4%BA%86%E5%BD%93%E6%97%B6%E5%9C%A8%E6%84%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88%E3%80%82 |
+| Y04 | https://github.com/KateYEEEE/thinkers-gift/issues/new?title=Y04&body=%E6%88%91%E9%80%9A%E8%BF%87%E6%8E%A8%E8%8D%90%E7%9A%84%E6%B8%A0%E9%81%93%EF%BC%8C%E5%AE%9E%E9%99%85%E5%B0%9D%E8%AF%95%E4%BA%86%E8%87%AA%E5%B7%B1%E6%84%9F%E5%85%B4%E8%B6%A3%E7%9A%84%E4%BA%8B%E3%80%82 |
