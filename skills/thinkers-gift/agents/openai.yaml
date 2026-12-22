@@ -1,0 +1,13 @@
+interface:
+  display_name: 思考者的礼物
+  short_description: 陪你把没说清的想法说清，把没想透的问题想深，也为你想尝试的事找到现实中的入口
+  default_prompt: 用 $thinkers-gift 陪我想想这件说不清的事，帮我发现自己究竟在意什么。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
